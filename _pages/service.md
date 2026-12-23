@@ -12,14 +12,14 @@ Conferences
 
 Recent Program Committee Member: 
 
-*  **2027**: [ICSE 2027 - Research Track](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee); [FSE 2027 - Research Track](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee); [ISSTA 2027 - Research Track](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee); [ICST 2027 - Research Track](https://conf.researchr.org/committee/icst-2027/icst-2027-research-papers-program-comittee)
+*  **2027**: [ICSE 2027 - Research Track](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee); [FSE 2027 - Research Track](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee); [ISSTA 2027 - Research Track](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee); [ICST 2027](https://conf.researchr.org/committee/icst-2027/icst-2027-research-papers-program-comittee)
 
-*  **2026**:[FSE 2026 - Research Track](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers); [ASE 2026 - Research Track](https://conf.researchr.org/track/ase-2026/ase-2026-research-track); [ISSTA 2026 - Research Track](https://conf.researchr.org/track/issta-2026/issta-2026-research-papers); [SANER 2026 - Research Track](https://conf.researchr.org/track/saner-2026/saner-2026-papers)
+*  **2026**:[FSE 2026 - Research Track](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers); [ASE 2026 - Research Track](https://conf.researchr.org/track/ase-2026/ase-2026-research-track); [ISSTA 2026 - Research Track](https://conf.researchr.org/track/issta-2026/issta-2026-research-papers); [SANER 2026](https://conf.researchr.org/track/saner-2026/saner-2026-papers)
 
 
-*  **2025**: [ICSE 2025 - Research Track](https://conf.researchr.org/committee/icse-2025/icse-2025-research-track-research-track); [ISSTA 2025 - Research Track](https://conf.researchr.org/committee/issta-2025/issta-2025-papers-program-committee); [ICST 2025 - Research Track](https://conf.researchr.org/committee/icst-2025/icst-2025-papers-program-committee); [SANER 2025 - Research Track](https://conf.researchr.org/committee/saner-2025/saner-2025-papers-program-committee) 
+*  **2025**: [ICSE 2025 - Research Track](https://conf.researchr.org/committee/icse-2025/icse-2025-research-track-research-track); [ISSTA 2025 - Research Track](https://conf.researchr.org/committee/issta-2025/issta-2025-papers-program-committee); [ICST 2025 - Research Track](https://conf.researchr.org/committee/icst-2025/icst-2025-papers-program-committee); [SANER 2025](https://conf.researchr.org/committee/saner-2025/saner-2025-papers-program-committee) 
 	
-*  **2024**: [ASE 2024 - Research Track](https://conf.researchr.org/committee/ase-2024/ase-2024-papers-program-committee); [ASE 2024 - Tool Demo Track](https://conf.researchr.org/committee/ase-2024/ase-2024-tool-demonstrations-program-committee); [ISSTA 2024 - Technical Track](https://2024.issta.org/committee/issta-2024-papers-program-committee); [ICST 2024 - Research Track](https://conf.researchr.org/track/icst-2024/icst-2024-papers); [SANER 2024 - Research Track](https://conf.researchr.org/track/saner-2024/saner-2024-papers); [ICSE 2024 - Artifact Evaluation Track](https://conf.researchr.org/track/icse-2024/icse-2024-artifact-evaluation); [ESEC/FSE 2024 - Artifacts Track](https://2024.esec-fse.org/committee/fse-2024-artifacts-program-committee)
+*  **2024**: [ASE 2024 - Research Track](https://conf.researchr.org/committee/ase-2024/ase-2024-papers-program-committee); [ASE 2024 - Tool Demo Track](https://conf.researchr.org/committee/ase-2024/ase-2024-tool-demonstrations-program-committee); [ISSTA 2024 - Technical Track](https://2024.issta.org/committee/issta-2024-papers-program-committee); [ICST 2024 - Research Track](https://conf.researchr.org/track/icst-2024/icst-2024-papers); [SANER 2024 - Research Track](https://conf.researchr.org/track/saner-2024/saner-2024-papers); [ICSE 2024 - Artifact Track](https://conf.researchr.org/track/icse-2024/icse-2024-artifact-evaluation); [ESEC/FSE 2024 - Artifacts Track](https://2024.esec-fse.org/committee/fse-2024-artifacts-program-committee)
 
 *  **2023**: [ASE 2023 - Research Track](https://conf.researchr.org/track/ase-2023/ase-2023-papers?); [ASE 2023 - Tool Demonstrations Track](https://conf.researchr.org/track/ase-2023/ase-2023-tool-demonstrations?); [ISSTA 2023 - Artifact Evaluation Track](https://2023.issta.org/track/issta-2023-artifact-evaluation)
 
@@ -39,8 +39,8 @@ Recent Journal Reviews:
 
 Full list of journal review service can be found on [orcid](https://orcid.org/0000-0002-0039-8106) or [web of science](https://www.webofscience.com/wos/author/record/ADE-1138-2022)
 
-*  TSE,  IEEE Transactions on Software Engineering (TSE 2021, 2022, 2023, 2024, 2025, 2026)
-*  TOSEM, ACM Transactions on Software Engineering and Methodology (TOSEM 2021, 2022, 2023, 2024, 2025, 2026)
+*  TSE,  IEEE Transactions on Software Engineering (TSE 2021 - present)
+*  TOSEM, ACM Transactions on Software Engineering and Methodology (TOSEM 2021 - present)
 *  TDSC, IEEE Transactions on Dependable and Secure Computing (TDSC 2025, 2026)
 *  TIFS, IEEE Transactions on Information Forensics and Security (TIFS 2025, 2026)
 *  EMSE,  Empirical software engineering (EMSE 2023, 2024, 2025, 2026)
