@@ -123,17 +123,17 @@ Our research focus is the analysis, testing and mitigation of failures in AI sys
 - [Ayush Arya Kashyap](https://ayusharyakashyap.github.io/ayush-portfolio.github.io/), iMTech CSE (expected 2027), IIIT, Bangalore: Sep. 2026 - Dec. 2026. 
  
 
-## Alumni 
+## Alumni  (Former Students/Staff)
 
-- [Yustynn Panicker](https://www.linkedin.com/in/yustynn/), PhD SUTD (2026), Former PhD SUTD (2022 - 2026), (co-supervised with [Prof. Sudipta Chattopadhyay](https://sudiptac.bitbucket.io/) and [Dr. Sun Sumei](https://www.a-star.edu.sg/i2r/about-i2r/i2r-management/sun-sumei))
+- [Yustynn Panicker](https://www.linkedin.com/in/yustynn/), PhD SUTD (2026), PhD SUTD (2022 - 2026), (co-supervised with [Prof. Sudipta Chattopadhyay](https://sudiptac.bitbucket.io/) and [Dr. Sun Sumei](https://www.a-star.edu.sg/i2r/about-i2r/i2r-management/sun-sumei))
 
-- [CHUA Jin Chou](https://www.linkedin.com/in/jin-chou-chua-6ba100151/), Former Research Assistant: 2025 - 2026 (now with Discovermarket Asia Pte. Ltd.) 
-- [PRADHAN Dhruv](https://www.linkedin.com/in/dhruv-pradhan-b8518a202/),Former Research Assistant: 2025 - 2026 (now with ST Engineering)
+- [CHUA Jin Chou](https://www.linkedin.com/in/jin-chou-chua-6ba100151/), Research Assistant: 2025 - 2026 (now with Discovermarket Asia Pte. Ltd.) 
+- [PRADHAN Dhruv](https://www.linkedin.com/in/dhruv-pradhan-b8518a202/), Research Assistant: 2025 - 2026 (now with ST Engineering)
 
-- [SRINIVASAN M.](https://www.linkedin.com/in/srinivasan-m-668154228/), IIIT, Bangalore. Former Visiting Student, Aug. 2025 - Jan. 2026
+- [SRINIVASAN M.](https://www.linkedin.com/in/srinivasan-m-668154228/), IIIT, Bangalore. Visiting Student, Aug. 2025 - Jan. 2026
 
-- [LWIN Kendrick](https://www.linkedin.com/in/kendrick-lwin/), RHUL, UK. Former Visiting Student, Aug. 2025
-- [HEUGEN Emily](www.linkedin.com/in/emily-heugen-720424394), University of Groningen, Netherlands. Former IROP Student, Sep. - Dec. 2025 
-- [ZHU Richard](https://richardyzhu.vercel.app/), University of Waterloo, Canada: Former IROP Student, Sep. - Dec. 2025 
-- [MEKKI Romain](https://www.linkedin.com/in/romain-mekki/), EURECOM (Sophia - Antipolis), France: Former IROP Student, Sep. - Dec. 2025
+- [LWIN Kendrick](https://www.linkedin.com/in/kendrick-lwin/), RHUL, UK. Visiting Student, Aug. 2025
+- [HEUGEN Emily](www.linkedin.com/in/emily-heugen-720424394), University of Groningen, Netherlands. IROP Student, Sep. - Dec. 2025 
+- [ZHU Richard](https://richardyzhu.vercel.app/), University of Waterloo, Canada: IROP Student, Sep. - Dec. 2025 
+- [MEKKI Romain](https://www.linkedin.com/in/romain-mekki/), EURECOM (Sophia - Antipolis), France: IROP Student, Sep. - Dec. 2025
 
