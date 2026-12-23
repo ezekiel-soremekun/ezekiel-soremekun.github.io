@@ -16,6 +16,8 @@ Recent Program Committee Member:
 
 	- [ICSE 2027 - Research Track](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee)
 	- [FSE 2027 - Research Track](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee)
+        - [ISSTA 2027 - Research Track](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee)
+        - [ICST 2027 - Research Track](https://conf.researchr.org/committee/icst-2027/icst-2027-research-papers-program-comittee)
 
 *  **2026**: 
 
@@ -57,6 +59,7 @@ Journals
 
 Full list of journal review service can be found on [orcid](https://orcid.org/0000-0002-0039-8106) or [web of science](https://www.webofscience.com/wos/author/record/ADE-1138-2022) 
 
+* Member (2026), Distinguished Reviewers Board, IEEE Transactions on Software Engineering (TSE)
 * [Member (2024), Distinguished Reviewers Board, ACM Transactions on Software Engineering and Methodology (TOSEM)](https://dl.acm.org/journal/tosem/distinguished-reviewers-board)
 
 
